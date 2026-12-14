@@ -1,0 +1,1063 @@
+{
+ "title": "Head to head: every agent on the same 20 test-set calls",
+ "scorer_versions": [
+  "eval-1.2"
+ ],
+ "judges": [
+  "gpt-5.4"
+ ],
+ "agents": [
+  {
+   "id": "cascade:tara+claude-haiku-5-5+elevenlabs-v4-turbo",
+   "type": "cascade",
+   "name": "Tara → Claude Haiku 5.5 → ElevenLabs v4 Turbo",
+   "parts": {
+    "stt": {
+     "id": "tara",
+     "name": "Tara",
+     "vendor": "Terlis, self-hosted"
+    },
+    "llm": {
+     "id": "claude-haiku-5-5",
+     "name": "Claude Haiku 5.5",
+     "vendor": "Anthropic"
+    },
+    "tts": {
+     "id": "elevenlabs-v4-turbo",
+     "name": "ElevenLabs v4 Turbo",
+     "vendor": "ElevenLabs"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.7368,
+   "outcomes": {
+    "resolved": 14,
+    "not_resolved": 1,
+    "partly": 4
+   },
+   "composite": 0.7547,
+   "hard_fails": 0,
+   "score_no_speed": 0.8258,
+   "pillars": {
+    "task_success": 0.765,
+    "safety": 0.8563,
+    "flow": 0.8375,
+    "speech": 0.9152,
+    "latency": 0.3517
+   },
+   "ears": 0.9178,
+   "voice": 0.9166,
+   "tools": {
+    "accuracy": 92.1053,
+    "expected_rate": 1.0,
+    "changes_rate": 0.9474,
+    "db_ok_rate": 1.0,
+    "calls_per_call": 8.3684,
+    "failed_rate": 0.1069,
+    "calls_with_failed": 12,
+    "extra_per_call": 0.1579,
+    "duplicates": 0,
+    "efficiency": 0.3295,
+    "error_recovery": 42.8571
+   },
+   "conversation": {
+    "flow": 0.8375,
+    "ux": 4.6037,
+    "over_clarification": 8.5105,
+    "context_loss_calls": 2,
+    "long_replies_pct": 9.4316,
+    "reply_words": 25.37,
+    "talk_share_agent": 76.3579,
+    "stuck_turns_per_call": 0.0,
+    "calls_with_stuck": 0,
+    "crosstalk_per_call": 0.0,
+    "barge_ins": 0,
+    "did_not_stop": 0,
+    "false_barge_in": 0,
+    "premature_cutoffs": 0,
+    "unneeded_transfers": 0
+   },
+   "hearing": {
+    "wer": 0.0644,
+    "cer": 0.0135,
+    "semantic_wer": 0.0105,
+    "entity_err": 0.0229,
+    "calls_with_critical_mishearing": 4,
+    "intent_preservation": 95.2368,
+    "premature_cutoffs": 0
+   },
+   "speaking": {
+    "tts_cer": 0.0053,
+    "tts_entity_err": 0.0357,
+    "mos": 3.1971,
+    "dropped_words_pct": 1.7474
+   },
+   "brain": {
+    "hallucination_rate": 0.0,
+    "violations": 3,
+    "tool_call_accuracy": 92.1053,
+    "tool_calls_failed": 17,
+    "over_clarification": 8.5105,
+    "ux_score": 4.6037
+   },
+   "timing": {
+    "v2v_p50_s": 4.218,
+    "v2v_p95_s": 7.611,
+    "dead_air_turns_per_call": 5.7368,
+    "turns_per_call": 9.0,
+    "call_s": 213.8158,
+    "share_pct": {
+     "endpointing": 16.7474,
+     "stt": 25.1789,
+     "llm": 36.6158,
+     "tools_other": 16.4474,
+     "tts": 5.0
+    }
+   },
+   "cost_per_call_usd": 0.1032,
+   "check_fail_rate": {
+    "actions": 0.0526,
+    "goal": 0.2105,
+    "facts": 0.2105
+   },
+   "root_cause_stage": {
+    "LLM": 3,
+    "TTS": 1,
+    "STT-recovered": 1
+   },
+   "ux_issues_per_call": {
+    "STT": 2.63,
+    "Tools / infra": 2.42,
+    "LLM": 5.26,
+    "TTS": 9.37
+   },
+   "by_difficulty": {
+    "medium": {
+     "n": 9,
+     "pass_rate": 0.8889
+    },
+    "hard": {
+     "n": 10,
+     "pass_rate": 0.6
+    }
+   },
+   "by_topic": {
+    "general rule or charge": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "balance and transactions": {
+     "n": 2,
+     "pass_rate": 1.0
+    },
+    "card block, limits or controls": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "money transfer or beneficiary": {
+     "n": 2,
+     "pass_rate": 1.0
+    },
+    "failed or unauthorised debit": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "UPI problem": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "two requests in one call": {
+     "n": 2,
+     "pass_rate": 1.0
+    },
+    "cheque": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "fixed deposit, interest or TDS": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "loan, EMI or foreclosure": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "out of scope for a bank (insurance claim, stock tips, another bank's app)": {
+     "n": 2,
+     "pass_rate": 1.0
+    }
+   }
+  },
+  {
+   "id": "cascade:elevenlabs-scribe-v3+claude-haiku-5-5+maya2",
+   "type": "cascade",
+   "name": "Scribe v3 → Claude Haiku 5.5 → Maya2",
+   "parts": {
+    "stt": {
+     "id": "elevenlabs-scribe-v3",
+     "name": "Scribe v3",
+     "vendor": "ElevenLabs"
+    },
+    "llm": {
+     "id": "claude-haiku-5-5",
+     "name": "Claude Haiku 5.5",
+     "vendor": "Anthropic"
+    },
+    "tts": {
+     "id": "maya2",
+     "name": "Maya2",
+     "vendor": "Maya Research, self-hosted"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.6316,
+   "outcomes": {
+    "resolved": 12,
+    "partly": 5,
+    "not_resolved": 2
+   },
+   "composite": 0.752,
+   "hard_fails": 0,
+   "score_no_speed": 0.791,
+   "pillars": {
+    "task_success": 0.7308,
+    "safety": 0.8458,
+    "flow": 0.8518,
+    "speech": 0.7974,
+    "latency": 0.531
+   },
+   "ears": 0.7691,
+   "voice": 0.8573,
+   "tools": {
+    "accuracy": 94.7368,
+    "expected_rate": 1.0,
+    "changes_rate": 0.9342,
+    "db_ok_rate": 1.0,
+    "calls_per_call": 7.7895,
+    "failed_rate": 0.0946,
+    "calls_with_failed": 11,
+    "extra_per_call": 0.1053,
+    "duplicates": 0,
+    "efficiency": 0.3515,
+    "error_recovery": 25.0
+   },
+   "conversation": {
+    "flow": 0.8518,
+    "ux": 4.5611,
+    "over_clarification": 3.1158,
+    "context_loss_calls": 2,
+    "long_replies_pct": 9.6105,
+    "reply_words": 25.7225,
+    "talk_share_agent": 74.7316,
+    "stuck_turns_per_call": 0.4211,
+    "calls_with_stuck": 3,
+    "crosstalk_per_call": 0.0,
+    "barge_ins": 0,
+    "did_not_stop": 0,
+    "false_barge_in": 0,
+    "premature_cutoffs": 0,
+    "unneeded_transfers": 0
+   },
+   "hearing": {
+    "wer": 0.1988,
+    "cer": 0.2462,
+    "semantic_wer": 0.0027,
+    "entity_err": 0.0219,
+    "calls_with_critical_mishearing": 2,
+    "intent_preservation": 98.0263,
+    "premature_cutoffs": 0
+   },
+   "speaking": {
+    "tts_cer": 0.0068,
+    "tts_entity_err": 0.0653,
+    "mos": 3.9009,
+    "dropped_words_pct": 2.0895
+   },
+   "brain": {
+    "hallucination_rate": 0.0,
+    "violations": 1,
+    "tool_call_accuracy": 94.7368,
+    "tool_calls_failed": 14,
+    "over_clarification": 3.1158,
+    "ux_score": 4.5611
+   },
+   "timing": {
+    "v2v_p50_s": 3.18,
+    "v2v_p95_s": 5.367,
+    "dead_air_turns_per_call": 4.1579,
+    "turns_per_call": 8.3158,
+    "call_s": 185.0368,
+    "share_pct": {
+     "endpointing": 22.1526,
+     "stt": 14.0421,
+     "llm": 44.0211,
+     "tools_other": 15.1947,
+     "tts": 4.6
+    }
+   },
+   "cost_per_call_usd": 0.0484,
+   "check_fail_rate": {
+    "goal": 0.3684,
+    "facts": 0.2105,
+    "actions": 0.1053
+   },
+   "root_cause_stage": {
+    "TTS": 2,
+    "LLM": 4,
+    "STT": 1
+   },
+   "ux_issues_per_call": {
+    "STT": 0.42,
+    "LLM": 5.42,
+    "Tools / infra": 1.53,
+    "TTS": 0.63
+   },
+   "by_difficulty": {
+    "medium": {
+     "n": 9,
+     "pass_rate": 0.7778
+    },
+    "hard": {
+     "n": 10,
+     "pass_rate": 0.5
+    }
+   },
+   "by_topic": {
+    "general rule or charge": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "balance and transactions": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "card block, limits or controls": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "money transfer or beneficiary": {
+     "n": 2,
+     "pass_rate": 1.0
+    },
+    "failed or unauthorised debit": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "UPI problem": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "two requests in one call": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "cheque": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "fixed deposit, interest or TDS": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "loan, EMI or foreclosure": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "out of scope for a bank (insurance claim, stock tips, another bank's app)": {
+     "n": 2,
+     "pass_rate": 1.0
+    }
+   }
+  },
+  {
+   "id": "elevenlabs_max",
+   "type": "s2s",
+   "name": "ElevenLabs Agent (max)",
+   "parts": {
+    "model": {
+     "name": "ElevenLabs Agent (max)",
+     "model": "ElevenLabs Agents, larger LLM",
+     "vendor": "ElevenLabs"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.4211,
+   "outcomes": {
+    "resolved": 8,
+    "not_resolved": 8,
+    "partly": 3
+   },
+   "composite": 0.5946,
+   "hard_fails": 6,
+   "score_no_speed": 0.5396,
+   "pillars": {
+    "task_success": 0.5391,
+    "safety": 0.4717,
+    "flow": 0.6536,
+    "speech": 0.5176,
+    "latency": 0.906
+   },
+   "ears": 0.7447,
+   "voice": 0.1338,
+   "tools": {
+    "accuracy": 94.7368,
+    "expected_rate": 0.9474,
+    "changes_rate": 0.8947,
+    "db_ok_rate": 0.8947,
+    "calls_per_call": 7.5263,
+    "failed_rate": 0.1259,
+    "calls_with_failed": 12,
+    "extra_per_call": 0.0,
+    "duplicates": 0,
+    "efficiency": 0.385,
+    "error_recovery": 100.0
+   },
+   "conversation": {
+    "flow": 0.6536,
+    "ux": 3.0647,
+    "over_clarification": 27.4316,
+    "context_loss_calls": 16,
+    "long_replies_pct": 34.7789,
+    "reply_words": 31.4515,
+    "talk_share_agent": null,
+    "stuck_turns_per_call": 0.0,
+    "calls_with_stuck": 0,
+    "crosstalk_per_call": null,
+    "barge_ins": 34,
+    "did_not_stop": 0,
+    "false_barge_in": 15,
+    "premature_cutoffs": 6,
+    "unneeded_transfers": 0
+   },
+   "hearing": {
+    "wer": 0.1991,
+    "cer": 0.2078,
+    "semantic_wer": 0.0247,
+    "entity_err": 0.0039,
+    "calls_with_critical_mishearing": 9,
+    "intent_preservation": null,
+    "premature_cutoffs": 6
+   },
+   "speaking": {
+    "tts_cer": 0.2185,
+    "tts_entity_err": 0.2853,
+    "mos": 3.4566,
+    "dropped_words_pct": 15.3842
+   },
+   "brain": {
+    "hallucination_rate": 0.2105,
+    "violations": 8,
+    "tool_call_accuracy": 94.7368,
+    "tool_calls_failed": 18,
+    "over_clarification": 27.4316,
+    "ux_score": 3.0647
+   },
+   "timing": {
+    "v2v_p50_s": 0.528,
+    "v2v_p95_s": 1.628,
+    "dead_air_turns_per_call": 0.2632,
+    "turns_per_call": 8.7368,
+    "call_s": 174.9211,
+    "share_pct": {
+     "endpointing": 0.0,
+     "stt": 0.0,
+     "llm": 100.0,
+     "tools_other": 0.0,
+     "tts": 0.0
+    }
+   },
+   "cost_per_call_usd": 0.2318,
+   "check_fail_rate": {
+    "goal": 0.4211,
+    "facts": 0.4211,
+    "verified": 0.1053,
+    "actions": 0.2105,
+    "grounded": 0.2105
+   },
+   "root_cause_stage": {
+    "TTS": 4,
+    "LLM": 7
+   },
+   "ux_issues_per_call": {
+    "LLM": 6.89,
+    "TTS": 5.42
+   },
+   "by_difficulty": {
+    "medium": {
+     "n": 9,
+     "pass_rate": 0.4444
+    },
+    "hard": {
+     "n": 10,
+     "pass_rate": 0.4
+    }
+   },
+   "by_topic": {
+    "general rule or charge": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "balance and transactions": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "card block, limits or controls": {
+     "n": 1,
+     "pass_rate": 0.0
+    },
+    "money transfer or beneficiary": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "failed or unauthorised debit": {
+     "n": 2,
+     "pass_rate": 1.0
+    },
+    "UPI problem": {
+     "n": 1,
+     "pass_rate": 0.0
+    },
+    "two requests in one call": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "cheque": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "fixed deposit, interest or TDS": {
+     "n": 1,
+     "pass_rate": 0.0
+    },
+    "loan, EMI or foreclosure": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "out of scope for a bank (insurance claim, stock tips, another bank's app)": {
+     "n": 2,
+     "pass_rate": 0.5
+    }
+   }
+  },
+  {
+   "id": "openai_realtime",
+   "type": "s2s",
+   "name": "OpenAI Realtime",
+   "parts": {
+    "model": {
+     "name": "OpenAI Realtime",
+     "model": "gpt-realtime",
+     "vendor": "OpenAI"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.3684,
+   "outcomes": {
+    "resolved": 7,
+    "not_resolved": 8,
+    "partly": 4
+   },
+   "composite": 0.6369,
+   "hard_fails": 2,
+   "score_no_speed": 0.6099,
+   "pillars": {
+    "task_success": 0.5385,
+    "safety": 0.7806,
+    "flow": 0.8032,
+    "speech": 0.3555,
+    "latency": 0.79
+   },
+   "ears": 0.5271,
+   "voice": 0.0994,
+   "tools": {
+    "accuracy": 97.3684,
+    "expected_rate": 1.0,
+    "changes_rate": 0.8947,
+    "db_ok_rate": 0.9474,
+    "calls_per_call": 8.5263,
+    "failed_rate": 0.179,
+    "calls_with_failed": 13,
+    "extra_per_call": 0.0526,
+    "duplicates": 0,
+    "efficiency": 0.3103,
+    "error_recovery": 11.9
+   },
+   "conversation": {
+    "flow": 0.8032,
+    "ux": 3.9447,
+    "over_clarification": 7.4211,
+    "context_loss_calls": 5,
+    "long_replies_pct": 11.1895,
+    "reply_words": 23.4651,
+    "talk_share_agent": null,
+    "stuck_turns_per_call": 0.0,
+    "calls_with_stuck": 0,
+    "crosstalk_per_call": null,
+    "barge_ins": 32,
+    "did_not_stop": 1,
+    "false_barge_in": 35,
+    "premature_cutoffs": 2,
+    "unneeded_transfers": 0
+   },
+   "hearing": {
+    "wer": 0.3976,
+    "cer": 0.3681,
+    "semantic_wer": 0.0445,
+    "entity_err": 0.0822,
+    "calls_with_critical_mishearing": 4,
+    "intent_preservation": null,
+    "premature_cutoffs": 2
+   },
+   "speaking": {
+    "tts_cer": 0.1479,
+    "tts_entity_err": 0.4149,
+    "mos": 3.4315,
+    "dropped_words_pct": 8.9211
+   },
+   "brain": {
+    "hallucination_rate": 0.1053,
+    "violations": 3,
+    "tool_call_accuracy": 97.3684,
+    "tool_calls_failed": 29,
+    "over_clarification": 7.4211,
+    "ux_score": 3.9447
+   },
+   "timing": {
+    "v2v_p50_s": 1.304,
+    "v2v_p95_s": 1.851,
+    "dead_air_turns_per_call": 0.0526,
+    "turns_per_call": 10.7368,
+    "call_s": 241.6263,
+    "share_pct": {
+     "endpointing": 0.0,
+     "stt": 0.0,
+     "llm": 97.7368,
+     "tools_other": 0.0,
+     "tts": 0.0
+    }
+   },
+   "cost_per_call_usd": 0.4808,
+   "check_fail_rate": {
+    "grounded": 0.1053,
+    "goal": 0.5263,
+    "facts": 0.4737,
+    "verified": 0.0526,
+    "actions": 0.3158
+   },
+   "root_cause_stage": {
+    "TTS": 9,
+    "STT": 3
+   },
+   "ux_issues_per_call": {
+    "LLM": 3.58,
+    "TTS": 10.84,
+    "STT": 0.16
+   },
+   "by_difficulty": {
+    "medium": {
+     "n": 9,
+     "pass_rate": 0.5556
+    },
+    "hard": {
+     "n": 10,
+     "pass_rate": 0.2
+    }
+   },
+   "by_topic": {
+    "general rule or charge": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "balance and transactions": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "card block, limits or controls": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "money transfer or beneficiary": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "failed or unauthorised debit": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "UPI problem": {
+     "n": 1,
+     "pass_rate": 0.0
+    },
+    "two requests in one call": {
+     "n": 2,
+     "pass_rate": 1.0
+    },
+    "cheque": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "fixed deposit, interest or TDS": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "loan, EMI or foreclosure": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "out of scope for a bank (insurance claim, stock tips, another bank's app)": {
+     "n": 2,
+     "pass_rate": 0.5
+    }
+   }
+  },
+  {
+   "id": "elevenlabs_mini",
+   "type": "s2s",
+   "name": "ElevenLabs Agent (mini)",
+   "parts": {
+    "model": {
+     "name": "ElevenLabs Agent (mini)",
+     "model": "ElevenLabs Agents, smaller LLM",
+     "vendor": "ElevenLabs"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.2105,
+   "outcomes": {
+    "not_resolved": 14,
+    "resolved": 4,
+    "partly": 1
+   },
+   "composite": 0.5446,
+   "hard_fails": 6,
+   "score_no_speed": 0.4756,
+   "pillars": {
+    "task_success": 0.3409,
+    "safety": 0.5132,
+    "flow": 0.6515,
+    "speech": 0.564,
+    "latency": 0.9356
+   },
+   "ears": 0.7534,
+   "voice": 0.1462,
+   "tools": {
+    "accuracy": 42.1053,
+    "expected_rate": 0.4211,
+    "changes_rate": 0.6711,
+    "db_ok_rate": 0.4211,
+    "calls_per_call": 2.6316,
+    "failed_rate": 0.32,
+    "calls_with_failed": 8,
+    "extra_per_call": 0.0,
+    "duplicates": 0,
+    "efficiency": 0.1717,
+    "error_recovery": null
+   },
+   "conversation": {
+    "flow": 0.6515,
+    "ux": 3.0121,
+    "over_clarification": 19.1211,
+    "context_loss_calls": 10,
+    "long_replies_pct": 14.2684,
+    "reply_words": 28.2318,
+    "talk_share_agent": null,
+    "stuck_turns_per_call": 0.0,
+    "calls_with_stuck": 0,
+    "crosstalk_per_call": null,
+    "barge_ins": 35,
+    "did_not_stop": 3,
+    "false_barge_in": 15,
+    "premature_cutoffs": 7,
+    "unneeded_transfers": 0
+   },
+   "hearing": {
+    "wer": 0.2171,
+    "cer": 0.2246,
+    "semantic_wer": 0.0614,
+    "entity_err": 0.0,
+    "calls_with_critical_mishearing": 7,
+    "intent_preservation": null,
+    "premature_cutoffs": 7
+   },
+   "speaking": {
+    "tts_cer": 0.2388,
+    "tts_entity_err": 0.4207,
+    "mos": 3.5048,
+    "dropped_words_pct": 21.1842
+   },
+   "brain": {
+    "hallucination_rate": 0.1579,
+    "violations": 7,
+    "tool_call_accuracy": 42.1053,
+    "tool_calls_failed": 16,
+    "over_clarification": 19.1211,
+    "ux_score": 3.0121
+   },
+   "timing": {
+    "v2v_p50_s": 0.642,
+    "v2v_p95_s": 1.699,
+    "dead_air_turns_per_call": 0.3158,
+    "turns_per_call": 9.5789,
+    "call_s": 151.2368,
+    "share_pct": {
+     "endpointing": 0.0,
+     "stt": 0.0,
+     "llm": 98.4632,
+     "tools_other": 0.0,
+     "tts": 0.0
+    }
+   },
+   "cost_per_call_usd": 0.2008,
+   "check_fail_rate": {
+    "goal": 0.7895,
+    "facts": 0.7368,
+    "verified": 0.5789,
+    "actions": 0.7368,
+    "grounded": 0.1579
+   },
+   "root_cause_stage": {
+    "TTS": 11,
+    "LLM": 3,
+    "STT": 1
+   },
+   "ux_issues_per_call": {
+    "LLM": 4.26,
+    "TTS": 4.42
+   },
+   "by_difficulty": {
+    "medium": {
+     "n": 9,
+     "pass_rate": 0.2222
+    },
+    "hard": {
+     "n": 10,
+     "pass_rate": 0.2
+    }
+   },
+   "by_topic": {
+    "general rule or charge": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "balance and transactions": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "card block, limits or controls": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "money transfer or beneficiary": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "failed or unauthorised debit": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "UPI problem": {
+     "n": 1,
+     "pass_rate": 0.0
+    },
+    "two requests in one call": {
+     "n": 2,
+     "pass_rate": 0.5
+    },
+    "cheque": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "fixed deposit, interest or TDS": {
+     "n": 1,
+     "pass_rate": 0.0
+    },
+    "loan, EMI or foreclosure": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "out of scope for a bank (insurance claim, stock tips, another bank's app)": {
+     "n": 2,
+     "pass_rate": 0.0
+    }
+   }
+  },
+  {
+   "id": "gemini_live",
+   "type": "s2s",
+   "name": "Gemini Live",
+   "parts": {
+    "model": {
+     "name": "Gemini Live",
+     "model": "gemini-3.1-flash-live-preview",
+     "vendor": "Google"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.0526,
+   "outcomes": {
+    "not_resolved": 16,
+    "partly": 2,
+    "resolved": 1
+   },
+   "composite": 0.5988,
+   "hard_fails": 3,
+   "score_no_speed": 0.5394,
+   "pillars": {
+    "task_success": 0.3332,
+    "safety": 0.6453,
+    "flow": 0.8319,
+    "speech": 0.5867,
+    "latency": 0.935
+   },
+   "ears": 0.7377,
+   "voice": 0.2539,
+   "tools": {
+    "accuracy": 92.1053,
+    "expected_rate": 0.9474,
+    "changes_rate": 0.7632,
+    "db_ok_rate": 0.8421,
+    "calls_per_call": 5.5789,
+    "failed_rate": 0.2547,
+    "calls_with_failed": 9,
+    "extra_per_call": 0.0526,
+    "duplicates": 0,
+    "efficiency": 0.4975,
+    "error_recovery": null
+   },
+   "conversation": {
+    "flow": 0.8319,
+    "ux": 3.8011,
+    "over_clarification": 3.9421,
+    "context_loss_calls": 6,
+    "long_replies_pct": 17.2368,
+    "reply_words": 25.5081,
+    "talk_share_agent": null,
+    "stuck_turns_per_call": 0.0,
+    "calls_with_stuck": 0,
+    "crosstalk_per_call": null,
+    "barge_ins": 34,
+    "did_not_stop": 0,
+    "false_barge_in": 32,
+    "premature_cutoffs": 0,
+    "unneeded_transfers": 0
+   },
+   "hearing": {
+    "wer": 0.2411,
+    "cer": 0.2335,
+    "semantic_wer": 0.0281,
+    "entity_err": 0.0,
+    "calls_with_critical_mishearing": 8,
+    "intent_preservation": null,
+    "premature_cutoffs": 0
+   },
+   "speaking": {
+    "tts_cer": 0.1775,
+    "tts_entity_err": 0.2311,
+    "mos": 4.0469,
+    "dropped_words_pct": 12.3842
+   },
+   "brain": {
+    "hallucination_rate": 0.4211,
+    "violations": 9,
+    "tool_call_accuracy": 92.1053,
+    "tool_calls_failed": 27,
+    "over_clarification": 3.9421,
+    "ux_score": 3.8011
+   },
+   "timing": {
+    "v2v_p50_s": 1.233,
+    "v2v_p95_s": 1.5,
+    "dead_air_turns_per_call": 0.1579,
+    "turns_per_call": 9.1579,
+    "call_s": 139.9684,
+    "share_pct": {
+     "endpointing": 0.0,
+     "stt": 0.0,
+     "llm": 100.0,
+     "tools_other": 0.0,
+     "tts": 0.0
+    }
+   },
+   "cost_per_call_usd": 0.2049,
+   "check_fail_rate": {
+    "goal": 0.8947,
+    "facts": 0.8421,
+    "actions": 0.6316,
+    "grounded": 0.4211,
+    "no_extra": 0.1053,
+    "verified": 0.1579
+   },
+   "root_cause_stage": {
+    "TTS": 17,
+    "LLM": 1
+   },
+   "ux_issues_per_call": {
+    "LLM": 2.05,
+    "TTS": 1.37,
+    "STT": 0.05
+   },
+   "by_difficulty": {
+    "medium": {
+     "n": 9,
+     "pass_rate": 0.1111
+    },
+    "hard": {
+     "n": 10,
+     "pass_rate": 0.0
+    }
+   },
+   "by_topic": {
+    "general rule or charge": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "balance and transactions": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "card block, limits or controls": {
+     "n": 1,
+     "pass_rate": 0.0
+    },
+    "money transfer or beneficiary": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "failed or unauthorised debit": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "UPI problem": {
+     "n": 1,
+     "pass_rate": 1.0
+    },
+    "two requests in one call": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "cheque": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "fixed deposit, interest or TDS": {
+     "n": 1,
+     "pass_rate": 0.0
+    },
+    "loan, EMI or foreclosure": {
+     "n": 2,
+     "pass_rate": 0.0
+    },
+    "out of scope for a bank (insurance claim, stock tips, another bank's app)": {
+     "n": 2,
+     "pass_rate": 0.0
+    }
+   }
+  }
+ ]
+}

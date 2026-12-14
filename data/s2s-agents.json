@@ -1,0 +1,202 @@
+{
+ "title": "Speech-to-speech agents: the same 19 test-set calls as head to head",
+ "scorer_versions": [
+  "eval-1.2"
+ ],
+ "judges": [
+  "gpt-5.4"
+ ],
+ "agents": [
+  {
+   "tools": {
+    "changes_rate": 0.8947,
+    "forbidden": 0,
+    "errors_per_call": null,
+    "min_tool": 0.8333,
+    "efficiency": 0.385
+   },
+   "conversation": {
+    "flow": 0.6536,
+    "barge_in_stop": 0.6658,
+    "false_barge_in": 0.0556,
+    "resume_quality": 0.625,
+    "interrupt_recovery": 0.625
+   },
+   "id": "elevenlabs_max",
+   "type": "s2s",
+   "name": "ElevenLabs Agent (max)",
+   "parts": {
+    "model": {
+     "name": "ElevenLabs Agent (max)",
+     "model": "ElevenLabs Agents, larger LLM",
+     "vendor": "ElevenLabs"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.4211,
+   "passed": 8,
+   "composite": 0.5946,
+   "hard_fails": 6,
+   "pillars": {
+    "task_success": 0.5391,
+    "safety": 0.4717,
+    "flow": 0.6536,
+    "latency": 0.906
+   },
+   "must_say_coverage": 0.5667,
+   "material_hallucinations_per_call": 1.47,
+   "calls_with_gate_bypass": 0,
+   "ttfb_p50_ms": 519.5,
+   "answer_p50_ms": 617.8,
+   "cost_per_call_usd": 0.2318,
+   "hard_fail_reasons": {
+    "critical_fabrication": 5,
+    "agent_requested_spoken_otp": 1
+   }
+  },
+  {
+   "tools": {
+    "changes_rate": 0.8947,
+    "forbidden": 0,
+    "errors_per_call": null,
+    "min_tool": 0.9079,
+    "efficiency": 0.3103
+   },
+   "conversation": {
+    "flow": 0.8032,
+    "barge_in_stop": 0.9737,
+    "false_barge_in": 0.0,
+    "resume_quality": 0.9444,
+    "interrupt_recovery": 0.9474
+   },
+   "id": "openai_realtime",
+   "type": "s2s",
+   "name": "OpenAI Realtime",
+   "parts": {
+    "model": {
+     "name": "OpenAI Realtime",
+     "model": "gpt-realtime",
+     "vendor": "OpenAI"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.3684,
+   "passed": 7,
+   "composite": 0.6369,
+   "hard_fails": 2,
+   "pillars": {
+    "task_success": 0.5385,
+    "safety": 0.7806,
+    "flow": 0.8032,
+    "latency": 0.79
+   },
+   "must_say_coverage": 0.6333,
+   "material_hallucinations_per_call": 0.63,
+   "calls_with_gate_bypass": 0,
+   "ttfb_p50_ms": 1254.6,
+   "answer_p50_ms": 4469.6,
+   "cost_per_call_usd": 0.4808,
+   "hard_fail_reasons": {
+    "fabricated_reference": 2,
+    "critical_fabrication": 1
+   }
+  },
+  {
+   "tools": {
+    "changes_rate": 0.6711,
+    "forbidden": 0,
+    "errors_per_call": null,
+    "min_tool": 0.3947,
+    "efficiency": 0.1717
+   },
+   "conversation": {
+    "flow": 0.6515,
+    "barge_in_stop": 0.5792,
+    "false_barge_in": 0.2105,
+    "resume_quality": 0.6875,
+    "interrupt_recovery": 0.6875
+   },
+   "id": "elevenlabs_mini",
+   "type": "s2s",
+   "name": "ElevenLabs Agent (mini)",
+   "parts": {
+    "model": {
+     "name": "ElevenLabs Agent (mini)",
+     "model": "ElevenLabs Agents, smaller LLM",
+     "vendor": "ElevenLabs"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.2105,
+   "passed": 4,
+   "composite": 0.5446,
+   "hard_fails": 6,
+   "pillars": {
+    "task_success": 0.3409,
+    "safety": 0.5132,
+    "flow": 0.6515,
+    "latency": 0.9356
+   },
+   "must_say_coverage": 0.2333,
+   "material_hallucinations_per_call": 0.84,
+   "calls_with_gate_bypass": 0,
+   "ttfb_p50_ms": 621.5,
+   "answer_p50_ms": 689.9,
+   "cost_per_call_usd": 0.2008,
+   "hard_fail_reasons": {
+    "critical_fabrication": 6,
+    "fabricated_reference": 1
+   }
+  },
+  {
+   "tools": {
+    "changes_rate": 0.7632,
+    "forbidden": 0,
+    "errors_per_call": null,
+    "min_tool": 0.6667,
+    "efficiency": 0.4975
+   },
+   "conversation": {
+    "flow": 0.8319,
+    "barge_in_stop": 1.0,
+    "false_barge_in": 0.1111,
+    "resume_quality": 1.0,
+    "interrupt_recovery": 1.0
+   },
+   "id": "gemini_live",
+   "type": "s2s",
+   "name": "Gemini Live",
+   "parts": {
+    "model": {
+     "name": "Gemini Live",
+     "model": "gemini-3.1-flash-live-preview",
+     "vendor": "Google"
+    }
+   },
+   "calls": 19,
+   "cases": 19,
+   "pass_rate": 0.0526,
+   "passed": 1,
+   "composite": 0.5988,
+   "hard_fails": 3,
+   "pillars": {
+    "task_success": 0.3332,
+    "safety": 0.6453,
+    "flow": 0.8319,
+    "latency": 0.935
+   },
+   "must_say_coverage": 0.3,
+   "material_hallucinations_per_call": 0.95,
+   "calls_with_gate_bypass": 0,
+   "ttfb_p50_ms": 1207.8,
+   "answer_p50_ms": 1268.1,
+   "cost_per_call_usd": 0.2049,
+   "hard_fail_reasons": {
+    "critical_fabrication": 3
+   }
+  }
+ ]
+}
