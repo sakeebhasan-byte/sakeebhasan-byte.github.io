@@ -33,7 +33,7 @@ function App(){
  const[d,setD]=f.useState(null),[err,setErr]=f.useState(null);
  const[sector,setS]=f.useState(()=>new URLSearchParams(location.search).get("sector")==="banking"?"banking":"telehealth");
  const setSector=s=>{setS(s);try{const u=new URL(location.href);u.searchParams.set("sector",s);history.replaceState(null,"",u)}catch(_){}};
- f.useEffect(()=>{document.documentElement.dataset.theme="light";document.title=PAGES[id].title+" · Dataset access · BRIDGE VOICE · Humyn Labs";fetch("/data/cascade-unified.json?v=20261218e").then(x=>x.json()).then(x=>setD(x.dataset_access)).catch(x=>setErr(String(x)))},[]);
+ f.useEffect(()=>{document.documentElement.dataset.theme="light";document.title=PAGES[id].title+" · Dataset access · BRIDGE VOICE · Humyn Labs";fetch("/data/cascade-unified.json?v=20261218f").then(x=>x.json()).then(x=>setD(x.dataset_access)).catch(x=>setErr(String(x)))},[]);
  return e.jsxs(Shell,{children:[
   e.jsx("header",{className:"top s2s-topbar",children:e.jsxs("div",{className:"wrap",children:[e.jsx("a",{href:"/","aria-label":"Bridge Voice home",children:e.jsx("img",{className:"logo",src:"/brand/humyn-labs-logo.png",alt:"Humyn Labs"})}),e.jsxs("div",{className:"s2s-top-links",children:[e.jsx("a",{className:"s2s-toplink",href:"/",children:"Overview"}),e.jsx("a",{className:"s2s-toplink",href:"/research",children:"Research"}),e.jsx("a",{className:"s2s-toplink",href:"/methodology",children:"Methodology"}),e.jsx("a",{className:"s2s-toplink",href:"/failure-examples.html",children:"Audio Catalog"})]})]})}),
   err&&e.jsxs("main",{className:"wrap loading",children:["Could not load dataset details: ",err]}),
